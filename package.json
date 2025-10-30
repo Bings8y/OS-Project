@@ -1,0 +1,40 @@
+{
+  "name": "advanced-os-virtualization-simulator",
+  "version": "1.0.0",
+  "description": "Advanced OS Virtualization Simulator (AOVS) - A comprehensive system for simulating OS virtualization concepts",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "lint": "eslint src/",
+    "docs": "jsdoc -c jsdoc.conf.json"
+  },
+  "keywords": [
+    "virtualization",
+    "hypervisor",
+    "operating-system",
+    "simulation",
+    "vm",
+    "scheduler"
+  ],
+  "author": "AOVS Development Team",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^9.4.1",
+    "inquirer": "^8.2.5",
+    "lodash": "^4.17.21",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.45.0",
+    "jest": "^29.6.1",
+    "jsdoc": "^4.0.2",
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
